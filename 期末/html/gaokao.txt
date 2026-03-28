@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+
+<head>
+    <title>腾讯网</title>
+    <meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<link rel="shortcut icon" href="https://mat1.gtimg.com/qqcdn/qqindex2021/favicon.ico">
+<link rel="dns-prefetch" href="//mat1.gtimg.com">
+<link rel="dns-prefetch" href="//pacaio.match.qq.com">
+<link rel="dns-prefetch" href="//i.news.qq.com">
+<script src="https://mat1.gtimg.com/qqcdn/qqindex2021/common-static/20240515201444/core3-37-1.min.js"></script>
+<script>
+  try {
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+  } catch {}
+</script>
+<script src="https://mat1.gtimg.com/www/js/emonitor/custom_ed041a23.js" charset="utf-8"></script>
+<script>
+  try {
+    window.emonitorIns = emonitor.create({
+      name: 'newsqq_searchPage',
+      atta: {
+        name: 'newsqq',
+      },
+      mode: '007',
+    });
+  } catch (err) {
+    console.warn(err);
+  }
+</script>
+<script src="https://mat1.gtimg.com/pingjs/ext2020/configF2017/5a978a31.js"></script>
+<link href="https://mat1.gtimg.com/qqcdn/qqindex2021/search/search-202465134010.css" rel="stylesheet">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script src="https://t.captcha.qq.com/TCaptcha.js"></script>
+    <iframe style="display: none;" src="https://i.news.qq.com/web_backend/getWebPacUid"></iframe>
+<script src="https://mat1.gtimg.com/qqcdn/qqindex2021/static/20231212123233/react.production.min.js"></script>
+<script src="https://mat1.gtimg.com/qqcdn/qqindex2021/static/20231212123233/react-dom.production.min.js"></script>
+<script src="https://mat1.gtimg.com/libs/jquery/1.12.0/jquery.min.js"></script>
+<script src="https://staticfile.qq.com/datong/universalReportH5/v3.5.9/universal-report.min.js"></script>
+<script defer async type="text/javascript" src="https://mat1.gtimg.com/qqcdn/qqindex2021/libs/barrier/aria.js?appid=9327b8b06379d9d1728bbfbe2025ef9c" charset="utf-8"></script>
+<script src="https://staticfile.qq.com/qimei/qimeisdk-web/0.6.3/lite.js"></script>
+<script>
+  try {
+    var qimeiWebLite = new QimeiWebLite({
+      appKey: "f385d759261a9ef7"
+    });
+  } catch (error) {
+    console.log(`QimeiWebLite实例化失败：${error}`);
+  }
+</script>
+<script type="text/javascript" src="https://mat1.gtimg.com/qqcdn/qqindex2021/search/search-202465134010.js"></script>
+<iframe id="videoFrame" style="display: none;" src="https://video.qq.com/cookie/sync_qqnews.html"></iframe>
+</body>
+
+</html>
